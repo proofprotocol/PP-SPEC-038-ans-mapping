@@ -5,7 +5,7 @@
 | Status | DRAFT v0.1 |
 | Author | Craig Thomas Ellrod |
 | Date | October 1, 2026 |
-| License | CC BY 4.0 |
+| License | Apache License 2.0 |
 | Maps to | Agent Name Service (ANS) |
 | Series | Proof Protocol Framework Mapping Specifications |
 
@@ -105,9 +105,9 @@ No affiliation, endorsement, certification, or sponsorship by ANS's maintainers 
 
 Agent Name Service (ANS) is external work. Its names, specifications, implementations, and expressive materials retain their original ownership and licensing.
 
-The ANS paper associated with this mapping has been reported as distributed under **CC BY 4.0**; code or other implementation artifacts may carry separate licenses and SHOULD be checked at their authoritative source before reuse.
+The ANS paper associated with this mapping has been reported as distributed under **Apache License 2.0**; code or other implementation artifacts may carry separate licenses and SHOULD be checked at their authoritative source before reuse.
 
-This Proof Protocol mapping is independently authored and Licensed under the Greater Good Commercial License 1.0 (see LICENSE.md); text CC BY 4.0 under its Part S. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 ## 11. Versioning
 
@@ -115,4 +115,4 @@ This mapping is versioned independently of ANS. Material upstream changes SHOULD
 
 ---
 
-*Proof Protocol · proofprotocol.io · CC BY 4.0*
+*Proof Protocol · proofprotocol.io · Apache License 2.0*
