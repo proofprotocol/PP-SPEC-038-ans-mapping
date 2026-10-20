@@ -1,7 +1,7 @@
 # Review Disclosure
 
 Work: PP-SPEC-038: Proof of Efficacy Mapping to Agent Name Service (ANS)
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 ## Declaration
 

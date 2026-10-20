@@ -1,7 +1,7 @@
 # PP-SPEC-038: Proof of Efficacy Mapping to Agent Name Service (ANS)
 
 **Status:** DRAFT v0.1  
-**Author:** Craig Ellrod / Nebulonium, Inc. / HACKERverse®  
+**Author:** Craig Thomas Ellrod  
 **License:** Proof Protocol License 1.0; text Apache License 2.0 under Part A. See LICENSE.md.
 
 **Normative specification:** [`PP-SPEC-038-Agent-Name-Service-ANS-Mapping.md`](./PP-SPEC-038-Agent-Name-Service-ANS-Mapping.md)

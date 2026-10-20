@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Status | DRAFT v0.1 |
-| Author | Craig Ellrod, Nebulonium, Inc. (dba HACKERverse®) |
+| Author | Craig Thomas Ellrod |
 | Date | October 1, 2026 |
 | License | Apache License 2.0 |
 | Maps to | Agent Name Service (ANS) |
@@ -93,7 +93,7 @@ A mapping therefore establishes **interoperability**, not architectural dependen
 
 ## 9. Relationship to Proof Protocol
 
-This mapping is part of the Proof Protocol specification family maintained by Nebulonium, Inc.
+This mapping is part of the Proof Protocol specification family maintained by Craig Thomas Ellrod.
 
 The relationship is intentionally asymmetric:
 
