@@ -5,7 +5,7 @@
 | Status | DRAFT v0.1 |
 | Author | Craig Thomas Ellrod |
 | Date | October 1, 2026 |
-| License | Apache License 2.0 |
+| License | CC BY 4.0 (earlier releases Apache License 2.0) |
 | Maps to | Agent Name Service (ANS) |
 | Series | Proof Protocol Framework Mapping Specifications |
 
@@ -87,7 +87,7 @@ External frameworks and protocols can identify **what to test**: threats, vulner
 
 No external framework or protocol is required for Proof Protocol to operate. A Proof Protocol implementation MAY use ANS, A2AS BASIC, MAESTRO, MITRE ATLAS, OWASP, AIVSS, a proprietary identity model, another recognized framework, or no external framework at all when the test condition is otherwise sufficiently defined.
 
-Adding, replacing, muting, or removing a framework mapping does not alter the Proof Protocol architecture, evidence model, Proof of Efficacy determination, ProofBundle™, ProofStamp™, ProofRegister™, or independent corroboration requirements.
+Adding, replacing, muting, or removing a framework mapping does not alter the Proof Protocol architecture, evidence model, Proof of Efficacy determination, ProofBundle™, ProofStamp™, ProofRegister™, or proof requirements.
 
 A mapping therefore establishes **interoperability**, not architectural dependency.
 
@@ -107,7 +107,7 @@ Agent Name Service (ANS) is external work. Its names, specifications, implementa
 
 The ANS paper associated with this mapping has been reported as distributed under **Apache License 2.0**; code or other implementation artifacts may carry separate licenses and SHOULD be checked at their authoritative source before reuse.
 
-This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 ## 11. Versioning
 
@@ -115,4 +115,4 @@ This mapping is versioned independently of ANS. Material upstream changes SHOULD
 
 ---
 
-*Proof Protocol · proofprotocol.io · Apache License 2.0*
+*Proof Protocol · proofprotocol.io · CC BY 4.0*
