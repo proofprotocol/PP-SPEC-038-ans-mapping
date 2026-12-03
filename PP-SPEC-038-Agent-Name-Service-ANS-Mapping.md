@@ -107,7 +107,7 @@ Agent Name Service (ANS) is external work. Its names, specifications, implementa
 
 The ANS paper associated with this mapping has been reported as distributed under **Apache License 2.0**; code or other implementation artifacts may carry separate licenses and SHOULD be checked at their authoritative source before reuse.
 
-This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.0 (see LICENSE.md); text Apache License 2.0 under Part A. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text of this version Apache License 2.0 (Part A6), later versions CC BY 4.0. Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 ## 11. Versioning
 
