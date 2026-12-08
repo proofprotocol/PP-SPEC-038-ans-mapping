@@ -1,11 +1,14 @@
 # PP-SPEC-038: Proof of Efficacy Mapping to Agent Name Service (ANS)
 
+<!-- DRAFT-BANNER -->
+> **DRAFT, under revision (December 7, 2026).** This specification is being corrected. Do not implement against this version until this notice is removed.
+
 | Field | Value |
 |---|---|
-| Status | DRAFT v0.1 |
+| Status | DRAFT v0.2 |
 | Author | Craig Thomas Ellrod |
 | Date | October 1, 2026 |
-| License | CC BY 4.0 (earlier releases Apache License 2.0) |
+| License | CC BY 4.0 |
 | Maps to | Agent Name Service (ANS) |
 | Series | Proof Protocol Framework Mapping Specifications |
 
@@ -107,7 +110,7 @@ Agent Name Service (ANS) is external work. Its names, specifications, implementa
 
 The ANS paper associated with this mapping has been reported as distributed under **Apache License 2.0**; code or other implementation artifacts may carry separate licenses and SHOULD be checked at their authoritative source before reuse.
 
-This Proof Protocol mapping is independently authored and Licensed under the Proof Protocol License 1.1 (see LICENSE.md); text CC BY 4.0 from the December 2, 2026 release, earlier releases Apache License 2.0 (Part A6). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
+This Proof Protocol mapping is independently authored and licensed under CC BY 4.0 (see LICENSE.md). Original inventor: Craig Thomas Ellrod (ORCID 0009-0004-1058-7666).
 
 ## 11. Versioning
 
